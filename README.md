@@ -3,7 +3,7 @@
 
 # Project Introduction 项目简介
 Hi! My name is Shuyu Wang. I am a Phd student at the University of Connecticut. I am a researcher in Creativity and Fan fiction. I am also a fan fiction writer.
-The project works for helping public and researchers who has interest with:
+### The project works for helping public and researchers who has interest with:
     1. What is fan fiction?
     2. How does fan fiction developed?
     3. How does fan fiction influence our world?
@@ -16,7 +16,7 @@ For better communicating between English world and Chinese world, all content wi
 If you have interest in this topic, you can leave me a message or send me email for furture discussion.
 
 大家好，我是王书语。我是康涅狄格大学的博士研究生。我的研究主要关注在创造力和同人文。同时我也是一名同人文写手。
-这个同人文研究百科主要为了让公众和研究者了解：
+### 这个同人文研究百科主要为了让公众和研究者了解：
     1. 什么是同人文？
     2. 同人文的发展历史
     3. 同人文对世界的影响
